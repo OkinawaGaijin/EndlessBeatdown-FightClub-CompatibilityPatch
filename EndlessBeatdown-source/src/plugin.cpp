@@ -818,6 +818,7 @@ bool in_fight_club(Vec3 pos)
     return false;
 }
 
+void clean_up();
 
 void update()
 {
